@@ -28,8 +28,8 @@ The encoders use a GPIO expander board from Adafruit which connects to a custom 
   * [Two 16 pin IDC sockets](https://www.digikey.com/product-detail/en/adam-tech/FCS-16-SG/2057-FCS-16-SG-ND/9832299)
 * [Extension cable for display](https://www.ebay.com/itm/26-Pin-2x13-2-54mm-Pitch-Male-Female-26-wire-IDC-Flat-Ribbon-Extension/272698894047)
 * Jumper wire for interrupt on the GPIO card
-* 3D printed front panel
-* Enclosure
+* 3D printed front panel - see [the Enclosure page](https://github.com/cmoore42/oscbox/wiki/Enclosure)
+* Enclosure - see [the Enclosure page](https://github.com/cmoore42/oscbox/wiki/Enclosure)
 * [USB extension cable](https://www.amazon.com/gp/product/B072FG6R66)
 
 # Encoder PC board
