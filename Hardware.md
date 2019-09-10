@@ -21,7 +21,7 @@ The encoders use a GPIO expander board from Adafruit which connects to a custom 
 * [Extra tall stacking header](https://www.adafruit.com/product/1112)
 * [Adafruit GPIO Expander Bonnet](https://www.adafruit.com/product/4132)
 * [Four rotary encoders](https://www.digikey.com/product-detail/en/bourns-inc/PEC11R-4220F-S0012/PEC11R-4220F-S0012-ND/4499661)
-* PC board for encoders - TODO:  Add link to PC board design, ordering details
+* PC board for encoders - see details below.
 * [Two 16 pin headers](https://www.digikey.com/product-detail/en/adam-tech/BHR-16-VUA/2057-BHR-16-VUA-ND/9832329)
 * Encoder cable assembly
   * [16 conductor ribbon cable](https://www.digikey.com/product-detail/en/3m/3365-16-300/3M157816-5-ND/9478305)
