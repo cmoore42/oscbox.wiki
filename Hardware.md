@@ -1,6 +1,21 @@
 
-# Complete list of parts
-* Orange Pi Zero
+# Hardware
+I decided to go with the "Pi" family of single board computers rather than the Arduino family.
+I find the Pis to be easy to powerful, easy to program, and not much more expensive that Arduinos.
+I used an Orange Pi Zero.
+I liked the fact that it had Ethernet as well as WiFi built in.  Plus, it was cheap (like me).
+You could probably also build this project with a Raspberry Pi Zero W, or a Raspberry Pi Zero, or even a full Raspberry Pi 3.
+Really what you need are:
+* A card that can run some flavor of Linux
+* GPIO pins in the standard 2x13 format of the Raspberry Pi
+* A USB port
+
+There are two main pieces that the processor has to talk to - the display and the encoders.
+The display is a 3.5 inch touchscreen that plugs straight onto the GPIO pins of the Pi.
+The encoders use a GPIO expander board from Adafruit which connects to a custom PC board with the encoders mounted to it.
+
+## Parts list
+* [Orange Pi Zero from Aliexpress](https://www.aliexpress.com/item/32761500374.html)
 * [3.5 inch TFT touchscreen LCD module](https://www.aliexpress.com/item/32707058182.html)
 * [Knob caps](https://www.aliexpress.com/item/32861064570.html)
 * [Extra tall stacking header](https://www.adafruit.com/product/1112)
