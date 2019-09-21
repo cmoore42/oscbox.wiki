@@ -38,5 +38,7 @@ The [encoder board design](https://github.com/cmoore42/oscbox/tree/master/hardwa
 The board serves two purposes - physical support for the encoders, and headers for ribbon cable connections.
 There are two connectors on the board - one for the rotary encoders and one for the push button connections for "clicking" the encoders.  I didn't use the second one, but it's there in case I want to use it in the future.
 
+Note:  If you've read this far you may realize that I had to order 5 PC boards for my encoders, but I only used one, so I have four left.  As a reward for reading this far, if you're one of the first 4 people to ask I'll send you one of my blank boards.  Free of charge in the US, outside the US you may have to help cover shipping costs.
+
 # Assembly
 ** TODO:  Add assembly instructions and pictures **
